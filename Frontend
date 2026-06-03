@@ -12,3 +12,5 @@ COPY ./Code/Frontend ./
 
 
 CMD ["npm", "run", "dev"]
+
+EXPOSE 3000

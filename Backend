@@ -18,4 +18,6 @@ COPY ./Code/Backend ./
 
 
 ENTRYPOINT [ "dotnet" ]
-CMD ["dotnet", "run", "--urls=http://0.0.0.0:5284"]
+CMD ["dotnet", "run", "--urls=http://0.0.0.0:5284", "--project", "./Iduca.Api"]
+
+EXPOSE 5284

@@ -23,6 +23,8 @@ services:
 
   ui:
     image: iduca-ui
+    ports:
+      - 2000:3000
     build: 
       context: .
       dockerfile: Frontend
